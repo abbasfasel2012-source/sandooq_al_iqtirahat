@@ -80,7 +80,7 @@
         <button id="save-detail" class="button button-primary">حفظ التغييرات</button>
         <label>إضافة رد يظهر للطالب<textarea id="new-reply" maxlength="2000" placeholder="اكتب رد الإدارة..."></textarea></label>
         <button id="send-reply" class="button button-dark">نشر الرد</button>
-        ${canManage()?`<div class="danger-zone"><button type="button" id="pin-btn" class="button button-outline">${x.pinned?"إلغاء التثبيت":"📌 تثبيت الشكوى"}</button><button type="button" id="delete-btn" class="button button-danger">🗑 حذف الشكوى</button></div>`:""}
+        ${canManage()?`<div class="danger-zone"><button type="button" id="pin-btn" class="button button-outline">${x.pinned?"إلغاء التثبيت":" تثبيت المقترح"}</button><button type="button" id="delete-btn" class="button button-danger">🗑 حذف المقترح</button></div>`:""}
         <div id="detail-message" class="notice hidden" role="status"></div>
       </div>`;
     $("copy-ref").addEventListener("click",()=>copyText(x.reference_number,$("copy-ref")));
